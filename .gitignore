@@ -1,3 +1,11 @@
+# Raw personal data exports: never upload
+data/raw/
+*.zip
+*.xml
+watch-history.json
+search-history.json
+StreamingHistory*.json
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
