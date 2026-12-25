@@ -17,16 +17,13 @@ Semester dates follow the university calendar: classes started on 16 February an
 
 For each round, H0 is that there is no difference between the two periods.
 
-| # | Round | Measure (daily unless stated) | My prediction |
+| # | Round | Daily measure | My prediction |
 |---|---|---|---|
 | H1 | Sleep | Distance of estimated bedtime from that period's median bedtime | Intern is more regular |
 | H2 | Movement | Steps | Intern walks more |
 | H3 | Music | Different artists per 10 tracks played | Student has more variety |
 | H4 | Night screen | Videos watched 00:00-05:00 | Intern watches fewer |
 | H5 | Day screen | Videos watched 05:00-24:00 | Intern watches fewer |
-| H6 | Food orders* | Orders per week | Intern orders less |
-
-\* Only if the data is available.
 
 **Estimated bedtime** is the start of the longest gap in phone activity (steps, stairs, Spotify, YouTube) between 20:00 and 12:00.
 
@@ -48,4 +45,4 @@ For each round, H0 is that there is no difference between the two periods.
 
 ## Changes
 
-None yet.
+- **25 December 2026:** Removed the food orders round (H6), because no order data was collected. No results had been looked at.

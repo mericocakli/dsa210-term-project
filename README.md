@@ -10,7 +10,7 @@ DSA210 term project by Meriç Ocaklı
 
 From 1 July to 28 August 2026 I worked as a full-time intern. My daily structure changed on a known date and changed back on a known date. That makes my own life a small natural experiment.
 
-I compare the two versions of myself in up to six rounds. A statistical test decides each round, and a round with no clear difference is a draw.
+I compare the two versions of myself in five rounds. A statistical test decides each round, and a round with no clear difference is a draw.
 
 "Better" is subjective, so the final page lets visitors choose what matters to them (sleep, movement, music...) and see who wins under *their* values.
 
@@ -32,9 +32,6 @@ I compare the two versions of myself in up to six rounds. A statistical test dec
 | 🎧 Music | Spotify | Artist variety | More variety |
 | 📱 Night screen | YouTube | Videos watched 00:00-05:00 | Fewer |
 | 📺 Day screen | YouTube | Videos watched 05:00-24:00 | Fewer |
-| 🍔 Food orders* | Delivery apps | Orders per week | Fewer |
-
-\* Included only if the data turns out to be available.
 
 ## Plan
 
@@ -49,7 +46,7 @@ I compare the two versions of myself in up to six rounds. A statistical test dec
 
 ## Privacy
 
-All data is my own. Raw exports are never uploaded. This repository will contain only daily or weekly summaries.
+All data is my own. Raw exports are never uploaded. This repository will contain only daily summaries.
 
 ## Limitations
 
