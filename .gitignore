@@ -1,3 +1,6 @@
+# Day-by-day personal table: keep local
+daily*.csv
+
 # Raw personal data exports: never upload
 data/raw/
 *.zip
