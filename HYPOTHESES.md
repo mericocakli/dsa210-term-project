@@ -46,3 +46,9 @@ For each round, H0 is that there is no difference between the two periods.
 ## Changes
 
 - **25 December 2026:** Removed the food orders round (H6), because no order data was collected. No results had been looked at.
+- **28 December 2026:** The Spotify export arrived. Before looking at any results, these details were fixed:
+  - A track counts as played if it ran for at least 30 seconds.
+  - H3 is the expected number of different artists in 10 random plays from that day. Days with fewer than 10 plays have no value.
+  - Weeks run Monday to Sunday. The effect size used in the test is the 5:2 weighted average of the weekday and weekend Cliff's delta.
+  - Night videos (00:00-05:00) belong to the calendar day on which they were watched.
+- **28 December 2026, later:** After the results were known, a bonus round on earlier bedtime was added. It is exploratory and does not count in the score.
